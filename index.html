@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Board Game - Connect Four</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Connect Four</h1>
+        </header>
+        <main id="game-container">
+            <div id="menu"></div>
+            <div id="board"></div>
+            <div id="game-info"></div>
+            <div id="move-history"></div>
+        </main>
+    </div>
+    <script src="src/models/Player.js"></script>
+    <script src="src/models/MoveHistory.js"></script>
+    <script src="src/models/GameState.js"></script>
+    <script src="src/controllers/AIController.js"></script>
+    <script src="src/controllers/StorageController.js"></script>
+    <script src="src/controllers/GameController.js"></script>
+    <script src="src/ui/UIRenderer.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
